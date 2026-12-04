@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Mori Medical Centre, its founding story, healthcare services, community commitment and institutional vision in Uriri, Migori County, Kenya.">
+  <meta name="theme-color" content="#0754b8">
+  <title>Our Story & Healthcare Services | Mori Medical Centre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .story-intro-grid { margin-top: 28px; }
+    .story-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 34px; }
+    .story-panel, .impact-card { background: #fff; border: 1px solid #e5ebf2; border-radius: 16px; padding: 25px; box-shadow: 0 8px 26px rgba(15,39,75,.05); }
+    .story-panel h3, .impact-card h3 { color: #17365f; margin: 10px 0; }
+    .story-panel p, .impact-card p, .story-closing p { color: #526174; line-height: 1.75; }
+    .story-closing { margin-top: 24px; padding: 28px 30px; border-left: 4px solid #0b8b70; background: #f2f8f7; border-radius: 0 14px 14px 0; }
+    .story-closing strong { display: block; color: #17365f; line-height: 1.7; margin-top: 12px; }
+    .patient-visits { margin: 30px 0 8px; padding: 30px 34px; border-radius: 18px; background: linear-gradient(120deg, #0f274b, #145b82); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 20px; box-shadow: 0 12px 30px rgba(15,39,75,.16); }
+    .patient-visits-number { display: block; color: #fff; font-family: Manrope, sans-serif; font-size: clamp(2.8rem, 7vw, 4.5rem); font-weight: 800; line-height: 1; letter-spacing: -2px; }
+    .patient-visits-label { display: block; margin-top: 9px; color: #fff; font-size: 1.05rem; font-weight: 700; }
+    .patient-visits-period { display: block; margin-top: 5px; color: #dce9f4; font-size: .9rem; }
+    .patient-visits-caption { max-width: 390px; color: #e6eff7; line-height: 1.65; }
+    .impact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
+    .impact-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: #eaf5f2; color: #087c68; font-size: 24px; }
+    .impact-note, .testimonial-note { color: #64748b; font-size: .92rem; line-height: 1.65; margin-top: 18px; }
+    .blog-read-label { display: inline-block; margin-top: 10px; color: #087c68; font-size: .82rem; font-weight: 700; }
+    .testimonial-intro { display: flex; gap: 20px; align-items: flex-start; max-width: 850px; margin: 28px auto 0; padding: 30px; background: #f4f8fc; border: 1px solid #e3ebf4; border-radius: 18px; }
+    .testimonial-mark { color: #0b8b70; font-family: Georgia, serif; font-size: 64px; line-height: .8; }
+    .testimonial-intro h3 { color: #17365f; margin: 0 0 10px; }
+    .testimonial-intro p { color: #526174; line-height: 1.75; }
+    @media (max-width: 760px) {
+      .story-details, .impact-grid { grid-template-columns: 1fr; }
+      .patient-visits { align-items: flex-start; flex-direction: column; padding: 25px; }
+      .story-panel, .impact-card { padding: 21px; }
+      .story-closing { padding: 22px; }
+      .testimonial-intro { padding: 22px; gap: 12px; }
+    }
+  </style>
+\n</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="top-location"><span aria-hidden="true">⌖</span> Mori Market, Uriri Sub-County, Migori County, Kenya</span>
+      <div class="top-contacts"><a href="tel:+254717410663">0717 410 663</a><span aria-hidden="true">·</span><a href="tel:+254740443873">0740 443 873</a><a href="mailto:morimedicalcentre@gmail.com">morimedicalcentre@gmail.com</a></div>
+      <span class="top-motto">Your Life, Our Priority</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Mori Medical Centre home">
+        <img class="brand-logo" src="assets/mori-logo.jpeg" alt="Mori Medical Centre official logo">
+        <span class="brand-copy"><strong>MORI <span>MEDICAL CENTRE</span></strong><small>Your Life, Our Priority</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">Our Story</a><a href="#services">Services</a><a href="#impact">Community</a><a href="#team">Our Team</a><a href="#blog">Health Blog</a><a href="#testimonials">Testimonials</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Make an Enquiry <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/hero-clinic-team.png" alt="Illustrative image of healthcare professionals outside a modern community clinic">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <span class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> CARING FOR OUR COMMUNITY</span>
+        <h1>Welcome to<br><span>Mori Medical Centre</span></h1>
+        <p class="hero-tagline">Your Life, Our Priority</p>
+        <p class="hero-description">Accessible, respectful and compassionate healthcare for individuals and families in our community.</p>
+        <div class="hero-actions">
+          <a class="btn btn-green" href="#contact">Make an Enquiry <span aria-hidden="true">→</span></a>
+          <a class="btn btn-glass" href="https://wa.me/254717410663?text=Hello%20Mori%20Medical%20Centre%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener"> <span class="whatsapp-mark" aria-hidden="true">◉</span> Chat on WhatsApp</a>
+        </div>
+        <p class="hero-footnote">Contact our team for service information and appointment enquiries.</p>
+      </div>
+      <div class="hero-bottom-accent"></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Our service values">
+      <div class="container trust-grid">
+        <div><span class="trust-icon">✓</span><div><strong>Respectful care</strong><small>Every person matters</small></div></div>
+        <div><span class="trust-icon">♡</span><div><strong>Patient centred</strong><small>Care with dignity</small></div></div>
+        <div><span class="trust-icon">⌖</span><div><strong>Community focused</strong><small>Located in Uriri, Migori</small></div></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">OUR STORY AND INSTITUTIONAL VISION</span><h2>A healthcare institution built with <em>purpose.</em></h2></div>
+          <p>Our story is one of commitment to community health, professional care and responsible institutional development.</p>
+        </div>
+        <div class="about-grid story-intro-grid">
+          <div class="about-photo-wrap">
+            <img src="assets/hero-clinic-team.png" alt="Illustrative healthcare team and clinic exterior" loading="lazy">
+            <div class="photo-note"><span class="note-symbol">✚</span><span><strong>Mori Medical Centre</strong><small>Established 1 May 2025</small></span></div>
+          </div>
+          <div class="section-copy">
+            <span class="eyebrow">INSTITUTIONAL INTRODUCTION</span>
+            <h3>Advancing accessible, quality and patient-centred healthcare.</h3>
+            <p>Mori Medical Centre is a developing healthcare institution located at Mori Market, Uriri Sub-County, Migori County, Kenya. Founded on 1 May 2025 by Veronica Nyaroka Gikunda and Nyapala Peter Omondi, the centre represents a shared vision of building a dependable healthcare institution that responds to community health needs while embracing professionalism, innovation, accountability and sustainable growth.</p>
+            <p>Our direction is centred on strengthening clinical standards, building organisational capacity, embracing appropriate healthcare technology and contributing to resilient community health systems.</p>
+            <div class="about-values"><span><b>✓</b> Compassion</span><span><b>✓</b> Professionalism</span><span><b>✓</b> Community</span></div>
+          </div>
+        </div>
+        <div class="story-details">
+          <article class="story-panel">
+            <span class="eyebrow">OUR FOUNDING</span>
+            <h3>A vision rooted in community health</h3>
+            <p>Mori Medical Centre was established through the shared initiative of its founders, who recognised the important role accessible healthcare facilities play in early medical intervention, diagnosis, treatment and preventive care. The centre began with the intention of developing an institution that could grow through professional service delivery, responsible management and meaningful community engagement.</p>
+          </article>
+          <article class="story-panel">
+            <span class="eyebrow">OUR PHILOSOPHY</span>
+            <h3>Care, dignity and responsibility</h3>
+            <p>We believe healthcare should be accessible, respectful and responsive to individual needs. Our institutional values include patient-centred care, professional ethics, quality and safety, integrity, innovation, community commitment and sustainability.</p>
+          </article>
+          <article class="story-panel">
+            <span class="eyebrow">OUR STANDARDS</span>
+            <h3>Building trust through responsible practice</h3>
+            <p>We are committed to strengthening clinical documentation, patient confidentiality, professional accountability, staff development, quality improvement and compliance with applicable Kenyan healthcare and data-protection requirements.</p>
+          </article>
+          <article class="story-panel">
+            <span class="eyebrow">OUR STRATEGIC DIRECTION</span>
+            <h3>Developing for the future</h3>
+            <p>Our long-term direction includes strengthening clinical and diagnostic capacity, healthcare infrastructure, maternal and child health, preventive health initiatives, workforce development and appropriate digital health systems. We aim to grow responsibly while maintaining a focus on service quality and community value.</p>
+          </article>
+        </div>
+        <div class="story-closing">
+          <p>Mori Medical Centre views its establishment as the beginning of a continuing institutional journey. We value constructive relationships, knowledge exchange and collaboration that advance healthcare quality and community well-being.</p>
+          <strong>Our purpose is clear: to advance accessible, quality and compassionate healthcare while building a stronger foundation for the future of community health.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">HOW WE CAN HELP</span><h2>Our healthcare <em>services</em></h2></div>
+          <p>Contact Mori Medical Centre to enquire about available services, operating hours and the support you need.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card"><span class="service-icon">✚</span><h3>Outpatient (OPD)</h3><p>Assessment and care for patients seeking medical attention without admission.</p></article>
+          <article class="service-card"><span class="service-icon">♡</span><h3>Consultations</h3><p>Clinical consultation, assessment and guidance based on individual healthcare needs.</p></article>
+          <article class="service-card"><span class="service-icon">⌕</span><h3>Laboratory</h3><p>Laboratory testing services to support clinical assessment and patient care.</p></article>
+          <article class="service-card"><span class="service-icon">＋</span><h3>Pharmacy</h3><p>Access to medicines and guidance on their appropriate and safe use.</p></article>
+          <article class="service-card"><span class="service-icon">♧</span><h3>Maternal & Child Health</h3><p>Maternal and child health services supporting mothers, children and families.</p></article>
+          <article class="service-card"><span class="service-icon">▱</span><h3>Inpatient</h3><p>In-facility care for patients who require admission, subject to facility capacity.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section impact-section" id="impact">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">OUR COMMUNITY COMMITMENT</span><h2>Healthcare with a <em>community focus.</em></h2></div>
+          <p>Our work is guided by the health needs of individuals and families in Uriri and the surrounding communities.</p>
+        </div>
+        <div class="patient-visits" aria-label="More than five thousand patient visits since opening on 1 May 2025">
+          <div>
+            <span class="patient-visits-number" data-count="5000" aria-label="More than five thousand">0+</span>
+            <span class="patient-visits-label">Patient Visits</span>
+            <span class="patient-visits-period">Since opening on 1 May 2025</span>
+          </div>
+          <p class="patient-visits-caption">A growing record of healthcare visits and interactions with individuals and families in our community.</p>
+        </div>
+        <div class="impact-grid">
+          <article class="impact-card"><span class="impact-icon">♡</span><h3>People at the centre</h3><p>We aim to make every patient interaction respectful, helpful and attentive to individual needs.</p></article>
+          <article class="impact-card"><span class="impact-icon">✚</span><h3>Essential healthcare</h3><p>Our service areas include outpatient care, consultations, laboratory, pharmacy, MCH and inpatient services.</p></article>
+          <article class="impact-card"><span class="impact-icon">⌖</span><h3>Rooted in Uriri</h3><p>Based at Mori Market, we are committed to contributing to the health and well-being of our surrounding community.</p></article>
+        </div>
+        <p class="impact-note">Patient visits represent service encounters and may include repeat visits by the same individual.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner"><div><span class="eyebrow eyebrow-light">WE ARE HERE TO HELP</span><h2>Need information or want to make an enquiry?</h2><p>Our team can help you with general enquiries and appointment requests.</p></div><a class="btn btn-white" href="https://wa.me/254717410663?text=Hello%20Mori%20Medical%20Centre%2C%20I%20would%20like%20some%20information." target="_blank" rel="noopener">Message us on WhatsApp <span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <section class="section team-section" id="team">
+      <div class="container team-grid">
+        <div class="team-copy"><span class="eyebrow">PEOPLE WHO CARE</span><h2>Meet the spirit of <em>our care.</em></h2><p>Our healthcare and support teams work together to make each patient interaction respectful, helpful and professional.</p><p class="image-disclaimer">The photographs on this website are AI-generated illustrations and do not depict actual Mori Medical Centre staff.</p><a class="text-link" href="#contact">Contact our team <span aria-hidden="true">→</span></a></div>
+        <div class="team-photo"><img src="assets/hero-clinic-team.png" alt="AI-generated illustration of a diverse healthcare team" loading="lazy"><span>Illustrative healthcare team image</span></div>
+      </div>
+    </section>
+
+    <section class="section patient-section" id="patient-info">
+      <div class="container patient-grid">
+        <div><span class="eyebrow">PATIENT INFORMATION</span><h2>Plan your visit with <em>confidence.</em></h2><p>For general enquiries, appointment requests or information about our services, contact the facility before visiting.</p></div>
+        <div class="patient-list"><div><span>01</span><p><strong>Make an enquiry</strong><small>Call, email or send a WhatsApp message.</small></p></div><div><span>02</span><p><strong>Confirm service information</strong><small>Ask about service availability and operating hours.</small></p></div><div><span>03</span><p><strong>Visit the facility</strong><small>Find us at Mori Market, Uriri Sub-County, Migori County.</small></p></div></div>
+      </div>
+    </section>
+
+    <section class="section health-section" id="blog">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">MORI HEALTH BLOG</span><h2>Knowledge for better <em>health.</em></h2></div><p>Health education and practical information to support informed conversations with qualified healthcare professionals.</p></div>
+        <div class="health-grid">
+          <article class="health-card"><img src="assets/laboratory.png" alt="Illustrative laboratory professional at work" loading="lazy"><div><span class="article-tag">PREVENTIVE HEALTH</span><h3>Why preventive health checks matter</h3><p>Routine health reviews can help identify concerns early and provide an opportunity to discuss which checks may be appropriate for you.</p><span class="blog-read-label">Health education</span></div></article>
+          <article class="health-card"><img src="assets/mch.png" alt="Illustrative maternal and child health consultation" loading="lazy"><div><span class="article-tag">FAMILY HEALTH</span><h3>The importance of maternal and child health visits</h3><p>Regular visits provide opportunities to monitor wellbeing, ask questions and receive guidance relevant to mothers and children.</p><span class="blog-read-label">Family health</span></div></article>
+          <article class="health-card"><img src="assets/pharmacy.png" alt="Illustrative pharmacist assisting a patient" loading="lazy"><div><span class="article-tag">MEDICINES</span><h3>Using medicines safely and responsibly</h3><p>Follow the instructions provided by your healthcare professional and ask a qualified provider if anything is unclear.</p><span class="blog-read-label">Medicine safety</span></div></article>
+        </div>
+        <p class="health-note">Health information on this website is general education and is not a substitute for personal medical assessment or emergency care.</p>
+      </div>
+    </section>
+
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">PATIENT EXPERIENCE</span><h2>Every experience <em>matters.</em></h2></div>
+          <p>We value the trust patients place in our team and remain committed to listening, learning and improving.</p>
+        </div>
+        <div class="testimonial-intro">
+          <span class="testimonial-mark">“</span>
+          <div><h3>Listening is part of good care.</h3><p>Patient feedback helps healthcare teams understand what is working well and where the experience can be improved. We welcome respectful feedback from patients and families.</p><p class="testimonial-note">Patient testimonials will be published here only when genuine feedback has been received and permission to share it has been obtained.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">HEALTHCARE IN PICTURES</span><h2>Our <em>gallery.</em></h2></div><p>Illustrative healthcare photographs used to introduce the types of services offered.</p></div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-wide"><img src="assets/hero-clinic-team.png" alt="AI-generated illustration of a community clinic and healthcare team" loading="lazy"><figcaption>Community healthcare</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/laboratory.png" alt="AI-generated laboratory scene" loading="lazy"><figcaption>Laboratory services</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/pharmacy.png" alt="AI-generated pharmacy scene" loading="lazy"><figcaption>Pharmacy services</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/mch.png" alt="AI-generated maternal and child health scene" loading="lazy"><figcaption>Maternal and child health</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/inpatient.png" alt="AI-generated inpatient ward scene" loading="lazy"><figcaption>Inpatient care</figcaption></figure>
+        </div>
+        <p class="image-disclaimer">Image notice: These are AI-generated illustrative images. They are not photographs of the actual facility, equipment, premises or staff.</p>
+      </div>
+    </section>
+
+
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><span class="eyebrow">CONTACT MORI</span><h2>We are here to <em>listen.</em></h2><p>For general enquiries and appointment requests, reach our team using the contact details below.</p>
+          <div class="contact-detail"><span>☎</span><div><small>Call us</small><a href="tel:+254717410663">0717 410 663</a><a href="tel:+254740443873">0740 443 873</a></div></div>
+          <div class="contact-detail"><span>✉</span><div><small>Email</small><a href="mailto:morimedicalcentre@gmail.com">morimedicalcentre@gmail.com</a></div></div>
+          <div class="contact-detail"><span>⌖</span><div><small>Visit us</small><strong>Mori Market, Uriri Sub-County, Migori County, Kenya</strong></div></div>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Mori+Market%2C+Uriri%2C+Migori+County%2C+Kenya" target="_blank" rel="noopener">Open location in Google Maps ↗</a>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send a general enquiry</h3>
+          <p class="form-intro">This form prepares a message in WhatsApp. Please do not include symptoms, diagnoses, test results or other confidential medical information.</p>
+          <label for="name">Your name</label><input id="name" name="name" required maxlength="80" autocomplete="name" placeholder="Enter your name">
+          <label for="phone">Phone number</label><input id="phone" name="phone" required maxlength="25" autocomplete="tel" inputmode="tel" placeholder="Enter your phone number">
+          <label for="topic">Enquiry type</label><select id="topic" name="topic"><option>General enquiry</option><option>Appointment request</option><option>Service information</option><option>Other</option></select>
+          <label for="message">Message</label><textarea id="message" name="message" required maxlength="500" rows="4" placeholder="How can we help? (No confidential medical information)"></textarea>
+          <button class="btn btn-blue" type="submit">Continue to WhatsApp <span aria-hidden="true">→</span></button>
+          <small class="form-note">Your message is not stored by this website. WhatsApp will open so you can review and send it.</small>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="footer-brand" href="#home"><img src="assets/mori-logo.jpeg" alt="Mori Medical Centre logo"><span><strong>MORI MEDICAL CENTRE</strong><small>Your Life, Our Priority</small></span></a>
+      <div class="footer-links"><a href="#about">Our Story</a><a href="#services">Services</a><a href="#blog">Health Blog</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a><a href="privacy.html">Privacy notice</a></div>
+      <a class="footer-whatsapp" href="https://wa.me/254717410663" target="_blank" rel="noopener">WhatsApp our team →</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Mori Medical Centre. All rights reserved.</span><span>Mori Market, Uriri Sub-County, Migori County, Kenya</span></div>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const counter = document.querySelector('[data-count="5000"]');
+      if (!counter) return;
+      const target = Number(counter.dataset.count);
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const showFinal = () => { counter.textContent = target.toLocaleString() + '+'; };
+      if (reducedMotion || !('IntersectionObserver' in window)) { showFinal(); return; }
+      let started = false;
+      const observer = new IntersectionObserver((entries) => {
+        if (started || !entries.some(entry => entry.isIntersecting)) return;
+        started = true;
+        const duration = 1600;
+        const start = performance.now();
+        const animate = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          counter.textContent = Math.floor(target * eased).toLocaleString() + (progress === 1 ? '+' : '');
+          if (progress < 1) requestAnimationFrame(animate);
+        };
+        requestAnimationFrame(animate);
+        observer.disconnect();
+      }, { threshold: 0.35 });
+      observer.observe(counter);
+    })();
+  </script>
+  </body>
+</html>
